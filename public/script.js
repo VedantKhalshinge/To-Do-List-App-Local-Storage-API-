@@ -1,3 +1,11 @@
+/**
+ * To-Do List App - Frontend Logic & Sync Engine
+ * 
+ * Author: Vedant Khalshinge
+ * Copyright (c) 2026 Vedant Khalshinge. All Rights Reserved.
+ * Unauthorized copying, modification, or distribution of this file is strictly prohibited.
+ */
+
 const LOCAL_STORAGE_KEY = 'todo_tasks';
 const API_BASE = '/tasks';
 

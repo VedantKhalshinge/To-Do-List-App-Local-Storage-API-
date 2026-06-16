@@ -1,3 +1,11 @@
+/**
+ * To-Do List App - Backend Server
+ * 
+ * Author: Vedant Khalshinge
+ * Copyright (c) 2026 Vedant Khalshinge. All Rights Reserved.
+ * Unauthorized copying, modification, or distribution of this file is strictly prohibited.
+ */
+
 const express = require('express');
 const cors = require('cors');
 const fs = require('fs');
